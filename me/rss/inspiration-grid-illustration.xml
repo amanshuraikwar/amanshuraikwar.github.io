@@ -7,6 +7,28 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Everyday Drama: Cinematic 3D Renders by Davide Rubini</title>
+      <link>https://theinspirationgrid.com/everyday-drama-cinematic-3d-renders-by-davide-rubini/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/everyday-drama-cinematic-3d-renders-by-davide-rubini/</guid>
+      <description>Italian designer Davide Rubini transforms ordinary desk accessories into striking visual compositions in Desk Snapshots, a self-initiated series of 3D renders inspired by cinematic stills and fine art photography.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/11/3d-davide-rubini-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/11/3d-davide-rubini-feature.jpg" />
+    </item>
+    <item>
+      <title>Seoul in Print: Slanted Magazine #48 Explores Korea’s Creative Scene</title>
+      <link>https://theinspirationgrid.com/seoul-in-print-slanted-magazine-48-explores-koreas-creative-scene/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/seoul-in-print-slanted-magazine-48-explores-koreas-creative-scene/</guid>
+      <description>The latest issue of Slanted Magazine takes us on a colorful journey through Seoul’s thriving creative scene.</description>
+      <category>Graphic Design</category>
+      <category>Illustration</category>
+      <category>Print Design</category>
+      <category>Typography</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/11/design-slanted-48-seoul-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/11/design-slanted-48-seoul-feature.jpg" />
+    </item>
+    <item>
       <title>Beyond the Page: Vibrant Illustrations &amp; Book Covers by Douglas Lopes</title>
       <link>https://theinspirationgrid.com/beyond-the-page-vibrant-illustrations-book-covers-by-douglas-lopes/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/beyond-the-page-vibrant-illustrations-book-covers-by-douglas-lopes/</guid>
@@ -306,26 +328,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/09/art-regina-yafasova-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/09/art-regina-yafasova-feature.jpg" />
-    </item>
-    <item>
-      <title>Drawing New Connections: Illustrations by Kateryna Bielobrova</title>
-      <link>https://theinspirationgrid.com/drawing-new-connections-illustrations-by-kateryna-bielobrova/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/drawing-new-connections-illustrations-by-kateryna-bielobrova/</guid>
-      <description>Illustrator Kateryna Bielobrova is back with a striking new body of work that shows how much her visual language has evolved since we last featured her in early 2025.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/09/illustration-kateryna-bielobrova-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/09/illustration-kateryna-bielobrova-feature.jpg" />
-    </item>
-    <item>
-      <title>Imposiball: Playful Sports Animations by Crtomir Just</title>
-      <link>https://theinspirationgrid.com/imposiball-playful-sports-animations-by-crtomir-just/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/imposiball-playful-sports-animations-by-crtomir-just/</guid>
-      <description>3D artist Crtomir Just is back on the grid with Imposiball, a series of short animations that turns familiar sporting environments into surreal visual puzzles.</description>
-      <category>Illustration</category>
-      <category>Video &amp; Motion</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/09/motion-crtomir-just-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/09/motion-crtomir-just-feature.jpg" />
     </item>
   </channel>
 </rss>
