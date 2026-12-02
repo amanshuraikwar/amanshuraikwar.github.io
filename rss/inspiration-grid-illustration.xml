@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Horns and Hardware: Retro Mecha Illustrations by moomoo</title>
+      <link>https://theinspirationgrid.com/horns-and-hardware-retro-mecha-illustrations-by-moomoo/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/horns-and-hardware-retro-mecha-illustrations-by-moomoo/</guid>
+      <description>Japanese illustrator moomoo is crafting an original world around a concept the artist calls “Showa 90s.”</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/illustration-moomoo-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/illustration-moomoo-feature.jpg" />
+    </item>
+    <item>
       <title>Everyday Drama: Cinematic 3D Renders by Davide Rubini</title>
       <link>https://theinspirationgrid.com/everyday-drama-cinematic-3d-renders-by-davide-rubini/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/everyday-drama-cinematic-3d-renders-by-davide-rubini/</guid>
@@ -318,16 +328,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-ilker-ture-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-ilker-ture-feature.jpg" />
-    </item>
-    <item>
-      <title>Walls of Wonder: Murals by Regina Yafasova</title>
-      <link>https://theinspirationgrid.com/walls-of-wonder-murals-by-regina-yafasova/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/walls-of-wonder-murals-by-regina-yafasova/</guid>
-      <description>Russian artist Regina Yafasova creates large-scale murals filled with graceful figures, lush botanical elements and carefully layered color.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/09/art-regina-yafasova-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/09/art-regina-yafasova-feature.jpg" />
     </item>
   </channel>
 </rss>
