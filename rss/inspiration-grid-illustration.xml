@@ -7,6 +7,27 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Synthetic Couture: Edgy Digital Fashion Concepts by Teresa Manzo</title>
+      <link>https://theinspirationgrid.com/synthetic-couture-edgy-digital-fashion-concepts-by-teresa-manzo/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/synthetic-couture-edgy-digital-fashion-concepts-by-teresa-manzo/</guid>
+      <description>Naples-based 3D artist Teresa Manzo explores the intersection of fashion, character design and digital art through a series of striking virtual editorials.</description>
+      <category>Art</category>
+      <category>Fashion &amp; Beauty</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/3d-teresa-manzo-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/3d-teresa-manzo-feature.jpg" />
+    </item>
+    <item>
+      <title>Lay of the Land: Tactile Data Maps by Florent Lavergne</title>
+      <link>https://theinspirationgrid.com/lay-of-the-land-tactile-data-maps-by-florent-lavergne/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/lay-of-the-land-tactile-data-maps-by-florent-lavergne/</guid>
+      <description>French designer Florent Lavergne turns raw scientific data into maps that look more like sculpted objects than visual charts.</description>
+      <category>Graphic Design</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/data-visualization-florent-lavergne-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/data-visualization-florent-lavergne-feature.jpg" />
+    </item>
+    <item>
       <title>Horns and Hardware: Retro Mecha Illustrations by moomoo</title>
       <link>https://theinspirationgrid.com/horns-and-hardware-retro-mecha-illustrations-by-moomoo/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/horns-and-hardware-retro-mecha-illustrations-by-moomoo/</guid>
@@ -308,26 +329,6 @@
       <category>Pop Culture</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-estevan-silveira-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-estevan-silveira-feature.jpg" />
-    </item>
-    <item>
-      <title>Everyday Cinema: Illustrator Nin Nin Turns Ordinary Moments Into Film Stills</title>
-      <link>https://theinspirationgrid.com/everyday-cinema-illustrator-nin-nin-turns-ordinary-moments-into-film-stills/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/everyday-cinema-illustrator-nin-nin-turns-ordinary-moments-into-film-stills/</guid>
-      <description>LA-based illustrator Nin Nin, also known as banahsuan, finds narrative in stillness, creating atmospheric slice-of-life scenes centered on quiet, everyday moments.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-nin-nin-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-nin-nin-feature.jpg" />
-    </item>
-    <item>
-      <title>Expressive Geometric Characters by Ilker Türe</title>
-      <link>https://theinspirationgrid.com/expressive-geometric-characters-by-ilker-ture/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/expressive-geometric-characters-by-ilker-ture/</guid>
-      <description>Turkey-based illustrator and art director Ilker Türe has spent 25 years developing his distinctive visual language, one that is shaped by bold geometry, expressive characters and playful storytelling.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-ilker-ture-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-ilker-ture-feature.jpg" />
     </item>
   </channel>
 </rss>
