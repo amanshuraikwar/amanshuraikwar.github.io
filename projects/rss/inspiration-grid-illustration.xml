@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Loose Ends: Delicate Embroidery Creations by Sheena Liam</title>
+      <link>https://theinspirationgrid.com/loose-ends-delicate-embroidery-creations-by-sheena-liam/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/loose-ends-delicate-embroidery-creations-by-sheena-liam/</guid>
+      <description>Malaysian textile artist Sheena Liam takes a beautifully minimalist approach to embroidery, using little more than dark green thread and raw canvas to explore themes of femininity, identity and human connection.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/art-sheena-liam-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/art-sheena-liam-feature.jpg" />
+    </item>
+    <item>
       <title>Synthetic Couture: Edgy Digital Fashion Concepts by Teresa Manzo</title>
       <link>https://theinspirationgrid.com/synthetic-couture-edgy-digital-fashion-concepts-by-teresa-manzo/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/synthetic-couture-edgy-digital-fashion-concepts-by-teresa-manzo/</guid>
@@ -318,17 +328,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-manuel-cetina-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-manuel-cetina-feature.jpg" />
-    </item>
-    <item>
-      <title>Illustrator Estevan Silveira Turns Pop Culture Icons into Graphic Short Stories</title>
-      <link>https://theinspirationgrid.com/illustrator-estevan-silveira-turns-pop-culture-icons-into-graphic-short-stories/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/illustrator-estevan-silveira-turns-pop-culture-icons-into-graphic-short-stories/</guid>
-      <description>São Paulo-based illustrator and graphic designer Estevan Silveira creates powerful illustrations inspired by pop culture, comic books, movies and video games.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <category>Pop Culture</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-estevan-silveira-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-estevan-silveira-feature.jpg" />
     </item>
   </channel>
 </rss>
