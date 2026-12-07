@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Lost Kingdoms: Cinematic Fantasy Landscapes by Raphael Lacoste</title>
+      <link>https://theinspirationgrid.com/lost-kingdoms-cinematic-fantasy-landscapes-by-raphael-lacoste/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/lost-kingdoms-cinematic-fantasy-landscapes-by-raphael-lacoste/</guid>
+      <description>Award-winning concept artist and art director Raphael Lacoste creates imaginary worlds filled with monumental architecture, breathtaking landscapes and remnants of mysterious civilizations.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/illustration-raphael-lacoste-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/illustration-raphael-lacoste-feature.jpg" />
+    </item>
+    <item>
       <title>Loose Ends: Delicate Embroidery Creations by Sheena Liam</title>
       <link>https://theinspirationgrid.com/loose-ends-delicate-embroidery-creations-by-sheena-liam/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/loose-ends-delicate-embroidery-creations-by-sheena-liam/</guid>
@@ -318,16 +328,6 @@
       <category>Print Design</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/book-nogood-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/book-nogood-feature.jpg" />
-    </item>
-    <item>
-      <title>Wild Glitch: Distorted Animal Portraits by Manuel Cetina</title>
-      <link>https://theinspirationgrid.com/wild-glitch-distorted-animal-portraits-by-manuel-cetina/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/wild-glitch-distorted-animal-portraits-by-manuel-cetina/</guid>
-      <description>Wild Glitch is another striking series by Mexican illustrator and art director Manuel Cetina, combining the raw intensity of wildlife with the visual chaos of digital glitches.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-manuel-cetina-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-manuel-cetina-feature.jpg" />
     </item>
   </channel>
 </rss>

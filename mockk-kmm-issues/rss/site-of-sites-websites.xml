@@ -7,6 +7,36 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/site-of-sites-websites.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Anagram Club</title>
+      <link>https://www.siteofsites.co/websites/anagram-club</link>
+      <guid isPermaLink="true">https://www.siteofsites.co/websites/anagram-club</guid>
+      <description>Featured by Site of Sites in 12/2026. Original website: https://www.anagram.club/</description>
+      <category>Agency</category>
+      <category>Portfolio</category>
+      <media:content url="https://static.wixstatic.com/media/ef5d4a_565651ccf40a4494ad889ec1f74fbc2f~mv2.png" medium="image" />
+      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_565651ccf40a4494ad889ec1f74fbc2f~mv2.png" />
+    </item>
+    <item>
+      <title>Deepgram</title>
+      <link>https://www.siteofsites.co/websites/deepgram</link>
+      <guid isPermaLink="true">https://www.siteofsites.co/websites/deepgram</guid>
+      <description>Featured by Site of Sites in 12/2026. Original website: https://deepgram.com/</description>
+      <category>Business &amp; Technology</category>
+      <category>Company / Brand website</category>
+      <media:content url="https://static.wixstatic.com/media/ef5d4a_7e397a0c908f439fa70f9a9169f4ebcc~mv2.png" medium="image" />
+      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_7e397a0c908f439fa70f9a9169f4ebcc~mv2.png" />
+    </item>
+    <item>
+      <title>Stripe Press</title>
+      <link>https://www.siteofsites.co/websites/stripe-press</link>
+      <guid isPermaLink="true">https://www.siteofsites.co/websites/stripe-press</guid>
+      <description>Featured by Site of Sites in 12/2026. Original website: https://stripe.press/</description>
+      <category>Colorful</category>
+      <category>Creative coding</category>
+      <media:content url="https://static.wixstatic.com/media/ef5d4a_2f09150250e44f7a8c1a7744e01f804f~mv2.png" medium="image" />
+      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_2f09150250e44f7a8c1a7744e01f804f~mv2.png" />
+    </item>
+    <item>
       <title>ROK</title>
       <link>https://www.siteofsites.co/websites/rok</link>
       <guid isPermaLink="true">https://www.siteofsites.co/websites/rok</guid>
@@ -372,38 +402,6 @@
       <category>Webflow</category>
       <media:content url="https://static.wixstatic.com/media/ef5d4a_7ef9624a197f417db8635a9fb52e3b9f~mv2.png" medium="image" />
       <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_7ef9624a197f417db8635a9fb52e3b9f~mv2.png" />
-    </item>
-    <item>
-      <title>ANDMADE Inc.</title>
-      <link>https://www.siteofsites.co/websites/andmade-inc.</link>
-      <guid isPermaLink="true">https://www.siteofsites.co/websites/andmade-inc.</guid>
-      <description>Featured by Site of Sites in 09/2026. Original website: https://andmade.jp/</description>
-      <category>Agency</category>
-      <category>Design</category>
-      <category>Portfolio</category>
-      <media:content url="https://static.wixstatic.com/media/ef5d4a_70144d11f6cf482e94399b6f5209b83b~mv2.png" medium="image" />
-      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_70144d11f6cf482e94399b6f5209b83b~mv2.png" />
-    </item>
-    <item>
-      <title>bleibtgleich'26</title>
-      <link>https://www.siteofsites.co/websites/bleibtgleich26</link>
-      <guid isPermaLink="true">https://www.siteofsites.co/websites/bleibtgleich26</guid>
-      <description>Featured by Site of Sites in 08/2026. Original website: https://bleibtgleich.dev/</description>
-      <category>Black &amp; White</category>
-      <category>Design</category>
-      <category>Portfolio</category>
-      <category>Webflow</category>
-      <media:content url="https://static.wixstatic.com/media/ef5d4a_84b44b7dba884ac5b5a86b21ee2254c4~mv2.jpg" medium="image" />
-      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_84b44b7dba884ac5b5a86b21ee2254c4~mv2.jpg" />
-    </item>
-    <item>
-      <title>A-lign studio</title>
-      <link>https://www.siteofsites.co/websites/a-lign-studio</link>
-      <guid isPermaLink="true">https://www.siteofsites.co/websites/a-lign-studio</guid>
-      <description>Featured by Site of Sites in 08/2026. Original website: https://www.a-lign.studio/</description>
-      <category>Design</category>
-      <media:content url="https://static.wixstatic.com/media/ef5d4a_d9e8da2abb3f4dffa9d6d49d46b37642~mv2.png" medium="image" />
-      <media:thumbnail url="https://static.wixstatic.com/media/ef5d4a_d9e8da2abb3f4dffa9d6d49d46b37642~mv2.png" />
     </item>
   </channel>
 </rss>
