@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-photography.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Time Between: Surreal Double Exposures by Navid Baraty</title>
+      <link>https://theinspirationgrid.com/the-time-between-surreal-double-exposures-by-navid-baraty/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/the-time-between-surreal-double-exposures-by-navid-baraty/</guid>
+      <description>Seattle-based photographer and visual artist Navid Baraty is back on our radar with The Time Between, an ongoing series of double exposures that explores the relationship between the built environment and the natural world.</description>
+      <category>Art</category>
+      <category>Photography</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/photography-navid-baraty-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/photography-navid-baraty-feature.jpg" />
+    </item>
+    <item>
       <title>Through the Haze: Atmospheric Bay Area Photography by Remo Daut</title>
       <link>https://theinspirationgrid.com/through-the-haze-atmospheric-photography-by-remo-daut/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/through-the-haze-atmospheric-photography-by-remo-daut/</guid>
@@ -306,15 +316,6 @@
       <category>Photography</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/photography-aishy-versailles-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/photography-aishy-versailles-feature.jpg" />
-    </item>
-    <item>
-      <title>Poland and Beyond: Landscape Photography by Mikołaj Gospodarek</title>
-      <link>https://theinspirationgrid.com/poland-and-beyond-landscape-photography-by-mikolaj-gospodarek/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/poland-and-beyond-landscape-photography-by-mikolaj-gospodarek/</guid>
-      <description>Polish photographer and travel writer Mikołaj Gospodarek captures landscapes shaped by dramatic light, changing seasons and a deep curiosity about place.</description>
-      <category>Photography</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/07/photography-mikolaj-gospodarek-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/07/photography-mikolaj-gospodarek-feature.jpg" />
     </item>
   </channel>
 </rss>
