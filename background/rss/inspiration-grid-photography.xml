@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-photography.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Face Value: The Outlandish Photography of Marius Sperlich</title>
+      <link>https://theinspirationgrid.com/face-value-the-outlandish-photography-of-marius-sperlich/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/face-value-the-outlandish-photography-of-marius-sperlich/</guid>
+      <description>Berlin-based German photographer and visual artist Marius Sperlich uses the human body as a canvas for his wonderfully bizarre visual experiments.</description>
+      <category>Art</category>
+      <category>Photography</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/photography-marius-sperlich-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/photography-marius-sperlich-feature.jpg" />
+    </item>
+    <item>
       <title>The Time Between: Surreal Double Exposures by Navid Baraty</title>
       <link>https://theinspirationgrid.com/the-time-between-surreal-double-exposures-by-navid-baraty/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/the-time-between-surreal-double-exposures-by-navid-baraty/</guid>
@@ -306,16 +316,6 @@
       <category>Photography</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/photography-oliver-takac-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/photography-oliver-takac-feature.jpg" />
-    </item>
-    <item>
-      <title>Versailles Dressed in Red and Blue: Stunning Photography by Aishy</title>
-      <link>https://theinspirationgrid.com/versailles-dressed-in-red-and-blue-stunning-photography-by-aishy/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/versailles-dressed-in-red-and-blue-stunning-photography-by-aishy/</guid>
-      <description>Paris-based photographer Aishy transforms the Château de Versailles into a vivid collision of color in this series titled Versailles Dressed in Red and Blue.</description>
-      <category>Art</category>
-      <category>Photography</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/photography-aishy-versailles-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/photography-aishy-versailles-feature.jpg" />
     </item>
   </channel>
 </rss>
