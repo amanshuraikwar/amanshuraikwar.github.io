@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Picking Up the Pieces: Ink and Ceramic Landscapes by María Ossandón Recart</title>
+      <link>https://theinspirationgrid.com/picking-up-the-pieces-ink-and-ceramic-landscapes-by-maria-ossandon-recart/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/picking-up-the-pieces-ink-and-ceramic-landscapes-by-maria-ossandon-recart/</guid>
+      <description>Chilean artist María Ossandón Recart breathes new life into fragments of broken ceramics, using their decorative motifs as starting points for beautifully detailed ink drawings.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/art-maria-ossandon-recart-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/art-maria-ossandon-recart-feature.jpg" />
+    </item>
+    <item>
       <title>Lost Kingdoms: Cinematic Fantasy Landscapes by Raphael Lacoste</title>
       <link>https://theinspirationgrid.com/lost-kingdoms-cinematic-fantasy-landscapes-by-raphael-lacoste/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/lost-kingdoms-cinematic-fantasy-landscapes-by-raphael-lacoste/</guid>
@@ -316,18 +326,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-jesus-sotes-vicente-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-jesus-sotes-vicente-feature.jpg" />
-    </item>
-    <item>
-      <title>Illustrator NoGood Gathers Five Years of Retro-Tech Art in a Self-Published Monograph</title>
-      <link>https://theinspirationgrid.com/illustrator-nogood-gathers-five-years-of-retro-tech-art-in-a-self-published-monograph/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/illustrator-nogood-gathers-five-years-of-retro-tech-art-in-a-self-published-monograph/</guid>
-      <description>Amsterdam-based illustrator Thomas Rohlfs, aka NoGood, has released The NoGood Book, a self-published monograph celebrating five years of creative work and the independent philosophy behind it.</description>
-      <category>Art</category>
-      <category>Graphic Design</category>
-      <category>Illustration</category>
-      <category>Print Design</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/book-nogood-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/book-nogood-feature.jpg" />
     </item>
   </channel>
 </rss>
