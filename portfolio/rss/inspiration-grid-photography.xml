@@ -7,6 +7,15 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-photography.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>LUNAR: Spacesuit Portraits by Christian Voigt</title>
+      <link>https://theinspirationgrid.com/lunar-spacesuit-portraits-by-christian-voigt/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/lunar-spacesuit-portraits-by-christian-voigt/</guid>
+      <description>In his captivating LUNAR series, photographer Christian Voigt explores the history of space exploration through the extraordinary equipment that has enabled humans to venture beyond our planet.</description>
+      <category>Photography</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/photography-christian-voigt-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/photography-christian-voigt-feature.jpg" />
+    </item>
+    <item>
       <title>Face Value: The Outlandish Photography of Marius Sperlich</title>
       <link>https://theinspirationgrid.com/face-value-the-outlandish-photography-of-marius-sperlich/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/face-value-the-outlandish-photography-of-marius-sperlich/</guid>
@@ -307,15 +316,6 @@
       <category>Photography</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/photography-dani-guindo-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/photography-dani-guindo-feature.jpg" />
-    </item>
-    <item>
-      <title>Nighttime Stories: Neon Portraits by Oliver Takac</title>
-      <link>https://theinspirationgrid.com/nighttime-stories-neon-portraits-by-oliver-takac/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/nighttime-stories-neon-portraits-by-oliver-takac/</guid>
-      <description>Slovak photographer, colorist and cinematographer Oliver Takáč creates atmospheric images that feel like stills pulled from movies we’ve never seen.</description>
-      <category>Photography</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/photography-oliver-takac-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/photography-oliver-takac-feature.jpg" />
     </item>
   </channel>
 </rss>

@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-industrial-design.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Silver Stallion: Ford Mustang Concept by Victor Pelin</title>
+      <link>https://theinspirationgrid.com/silver-stallion-ford-mustang-concept-by-victor-pelin/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/silver-stallion-ford-mustang-concept-by-victor-pelin/</guid>
+      <description>Milan-based designer Victor Pelin reimagines one of the most iconic American muscle cars with this sleek, futuristic interpretation of the Ford Mustang.</description>
+      <category>Industrial Design</category>
+      <category>Vehicle Design</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/mustang-concept-victor-pelin-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/mustang-concept-victor-pelin-feature.jpg" />
+    </item>
+    <item>
       <title>Ultrahuman Extends Holiday Deals With Up to 46% Off Ring AIR and 38% Off Ring PRO</title>
       <link>https://theinspirationgrid.com/editorial/ultrahuman-extends-holiday-deals-with-up-to-46-off-ring-air-and-38-off-ring-pro/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/editorial/ultrahuman-extends-holiday-deals-with-up-to-46-off-ring-air-and-38-off-ring-pro/</guid>
@@ -349,18 +359,6 @@
       <category>Technology</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/genki-manta-launch-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/genki-manta-launch-feature.jpg" />
-    </item>
-    <item>
-      <title>KONKR Pocket Advance Review: The Game Boy Advance Reborn for $89</title>
-      <link>https://theinspirationgrid.com/editorial/konkr-pocket-advance-review-the-game-boy-advance-reborn-for-89/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/editorial/konkr-pocket-advance-review-the-game-boy-advance-reborn-for-89/</guid>
-      <description>The KONKR Pocket Advance is an unapologetic love letter to Nintendo’s original Game Boy Advance, recreating the familiar horizontal form factor with a modern screen, much more capable hardware and extra controls.</description>
-      <category>Gaming</category>
-      <category>Industrial Design</category>
-      <category>Product Design</category>
-      <category>Technology</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/konkr-pocket-advance-review-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/konkr-pocket-advance-review-feature.jpg" />
     </item>
   </channel>
 </rss>
