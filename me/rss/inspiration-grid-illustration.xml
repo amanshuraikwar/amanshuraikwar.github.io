@@ -7,6 +7,17 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Heroes, Villains &amp; Everything in Between: Digital Art by Ivan Smirnov</title>
+      <link>https://theinspirationgrid.com/heroes-villains-everything-in-between-digital-art-by-ivan-smirnov/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/heroes-villains-everything-in-between-digital-art-by-ivan-smirnov/</guid>
+      <description>Digital artist and concept designer Ivan Smirnov paints scenes that feel like the first frame of an animated feature.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <category>Pop Culture</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/illustration-ivan-smirnov-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/illustration-ivan-smirnov-feature.jpg" />
+    </item>
+    <item>
       <title>Picking Up the Pieces: Ink and Ceramic Landscapes by María Ossandón Recart</title>
       <link>https://theinspirationgrid.com/picking-up-the-pieces-ink-and-ceramic-landscapes-by-maria-ossandon-recart/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/picking-up-the-pieces-ink-and-ceramic-landscapes-by-maria-ossandon-recart/</guid>
@@ -316,16 +327,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-christoph-frei-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-christoph-frei-feature.jpg" />
-    </item>
-    <item>
-      <title>This Book Will Make You Psychic: Mystical Illustrations by Jesús Sotés Vicente</title>
-      <link>https://theinspirationgrid.com/this-book-will-make-you-psychic-mystical-illustrations-by-jesus-sotes-vicente/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/this-book-will-make-you-psychic-mystical-illustrations-by-jesus-sotes-vicente/</guid>
-      <description>Spanish illustrator Jesús Sotés Vicente has created a mesmerizing collection of illustrations for This Book Will Make You Psychic, a book by author and tarot expert Kerry Ward.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-jesus-sotes-vicente-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-jesus-sotes-vicente-feature.jpg" />
     </item>
   </channel>
 </rss>
