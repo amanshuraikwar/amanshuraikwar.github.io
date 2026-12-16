@@ -7,6 +7,18 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pumped Up: Inflatable Race Car Characters by Chris Labrooy</title>
+      <link>https://theinspirationgrid.com/pumped-up-inflatable-race-car-characters-by-chris-labrooy/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/pumped-up-inflatable-race-car-characters-by-chris-labrooy/</guid>
+      <description>Longtime Inspiration Grid favorite Chris Labrooy is back with another wonderfully absurd exploration of automotive culture.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <category>Pop Culture</category>
+      <category>Vehicle Design</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/3d-chris-labrooy-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/3d-chris-labrooy-feature.jpg" />
+    </item>
+    <item>
       <title>Heroes, Villains &amp; Everything in Between: Digital Art by Ivan Smirnov</title>
       <link>https://theinspirationgrid.com/heroes-villains-everything-in-between-digital-art-by-ivan-smirnov/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/heroes-villains-everything-in-between-digital-art-by-ivan-smirnov/</guid>
@@ -317,16 +329,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-adara-sanchez-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-adara-sanchez-feature.jpg" />
-    </item>
-    <item>
-      <title>Colorful Graphic Storytelling by Christoph Frei</title>
-      <link>https://theinspirationgrid.com/colorful-graphic-storytelling-by-christoph-frei/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/colorful-graphic-storytelling-by-christoph-frei/</guid>
-      <description>Swiss illustrator and graphic designer Christoph Frei creates vibrant, character-filled illustrations that combine bold geometric shapes, playful compositions and a distinctive sense of storytelling.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-christoph-frei-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-christoph-frei-feature.jpg" />
     </item>
   </channel>
 </rss>
