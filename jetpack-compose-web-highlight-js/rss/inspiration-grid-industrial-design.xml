@@ -7,6 +7,17 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-industrial-design.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Timekettle Wants to Make AI Translation Smarter by Giving It a Memory</title>
+      <link>https://theinspirationgrid.com/editorial/timekettle-wants-to-make-ai-translation-smarter-by-giving-it-a-memory/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/editorial/timekettle-wants-to-make-ai-translation-smarter-by-giving-it-a-memory/</guid>
+      <description>Ahead of CES 2027, Timekettle is sharing a glimpse into the future of real-time translation, with new tech designed to learn from our conversations.</description>
+      <category>Industrial Design</category>
+      <category>Product Design</category>
+      <category>Technology</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/timekettle-ces-2027-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/timekettle-ces-2027-feature.jpg" />
+    </item>
+    <item>
       <title>Silver Stallion: Ford Mustang Concept by Victor Pelin</title>
       <link>https://theinspirationgrid.com/silver-stallion-ford-mustang-concept-by-victor-pelin/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/silver-stallion-ford-mustang-concept-by-victor-pelin/</guid>
@@ -347,18 +358,6 @@
       <category>Technology</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/epomaker-carbonx-mouse-review-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/epomaker-carbonx-mouse-review-feature.jpg" />
-    </item>
-    <item>
-      <title>Genki’s Manta Controller is Now Live on Kickstarter With a Screen, Adjustable Sticks &amp; an Onboard Controller OS</title>
-      <link>https://theinspirationgrid.com/editorial/genkis-manta-controller-is-now-live-on-kickstarter-with-a-screen-adjustable-sticks-an-onboard-controller-os/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/editorial/genkis-manta-controller-is-now-live-on-kickstarter-with-a-screen-adjustable-sticks-an-onboard-controller-os/</guid>
-      <description>Following their five-day Controller Technology Museum experience, Genki has officially pulled back the curtain on Manta, an ambitious new premium controller that is now live on Kickstarter.</description>
-      <category>Gaming</category>
-      <category>Industrial Design</category>
-      <category>Product Design</category>
-      <category>Technology</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/genki-manta-launch-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/genki-manta-launch-feature.jpg" />
     </item>
   </channel>
 </rss>

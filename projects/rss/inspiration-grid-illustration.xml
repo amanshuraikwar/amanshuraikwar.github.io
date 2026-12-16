@@ -7,6 +7,17 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Living Geometry: 3D Architectural Explorations by Doze Studio</title>
+      <link>https://theinspirationgrid.com/living-geometry-3d-architectural-explorations-by-doze-studio/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/living-geometry-3d-architectural-explorations-by-doze-studio/</guid>
+      <description>In their experimental 3D series Elevate, Nantes-based creative collective Doze Studio explores the expressive possibilities of architecture when its traditionally static components are set in motion.</description>
+      <category>Architecture</category>
+      <category>Illustration</category>
+      <category>Video &amp; Motion</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/3d-elevate-doze-studio-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/3d-elevate-doze-studio-feature.jpg" />
+    </item>
+    <item>
       <title>Pumped Up: Inflatable Race Car Characters by Chris Labrooy</title>
       <link>https://theinspirationgrid.com/pumped-up-inflatable-race-car-characters-by-chris-labrooy/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/pumped-up-inflatable-race-car-characters-by-chris-labrooy/</guid>
@@ -319,16 +330,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/3d-marko-vuckovic-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/3d-marko-vuckovic-feature.jpg" />
-    </item>
-    <item>
-      <title>Poetic &amp; Surreal Illustrations by Adara Sánchez</title>
-      <link>https://theinspirationgrid.com/poetic-surreal-illustrations-by-adara-sanchez/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/poetic-surreal-illustrations-by-adara-sanchez/</guid>
-      <description>Spanish illustrator Adara Sánchez combines delicate drawing, rich textures and vibrant colors with a distinctly surreal sensibility to create captivating artworks.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-adara-sanchez-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-adara-sanchez-feature.jpg" />
     </item>
   </channel>
 </rss>
