@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-photography.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Before They Burst: Fleeting Bubble Sculptures by Øystein Sture Aspelund</title>
+      <link>https://theinspirationgrid.com/before-they-burst-fleeting-bubble-sculptures-by-oystein-sture-aspelund/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/before-they-burst-fleeting-bubble-sculptures-by-oystein-sture-aspelund/</guid>
+      <description>Norwegian photographer Øystein Sture Aspelund explores the fluid and often unpredictable nature of human emotions in his mesmerizing FLUX series.</description>
+      <category>Art</category>
+      <category>Photography</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/photography-oystein-aspelund-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/photography-oystein-aspelund-feature.jpg" />
+    </item>
+    <item>
       <title>Make-Believe Boulevards: Theme Park Photography by Diego Speroni</title>
       <link>https://theinspirationgrid.com/make-believe-boulevards-theme-park-photography-by-diego-speroni/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/make-believe-boulevards-theme-park-photography-by-diego-speroni/</guid>
@@ -306,16 +316,6 @@
       <category>Photography</category>
       <media:content url="https://inspgr.id/app/uploads/2026/09/photography-jacob-howard-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/09/photography-jacob-howard-feature.jpg" />
-    </item>
-    <item>
-      <title>Scientific Artist Wenting Zhu Crystallizes the Seasons in Petri Dishes</title>
-      <link>https://theinspirationgrid.com/scientific-artist-wenting-zhu-crystallizes-the-seasons-in-petri-dishes/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/scientific-artist-wenting-zhu-crystallizes-the-seasons-in-petri-dishes/</guid>
-      <description>Chinese scientific artist Wenting Zhu turns petri dishes into miniature seasonal landscapes in Crystal Garden: Seasons, a vibrant series created through a delicate collaboration between artistic intention and natural formation.</description>
-      <category>Art</category>
-      <category>Photography</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/art-wenting-zhu-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/art-wenting-zhu-feature.jpg" />
     </item>
   </channel>
 </rss>
