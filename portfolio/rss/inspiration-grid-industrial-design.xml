@@ -7,6 +7,17 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-industrial-design.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Creality Raptor Pro Max Review: Taking 3D Scanning to the Next Level</title>
+      <link>https://theinspirationgrid.com/editorial/creality-raptor-pro-max-review-taking-3d-scanning-to-the-next-level/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/editorial/creality-raptor-pro-max-review-taking-3d-scanning-to-the-next-level/</guid>
+      <description>Designed with industrial applications in mind, the Creality Raptor Pro Max is also a fascinating tool for exploring the creative side of 3D scanning.</description>
+      <category>Industrial Design</category>
+      <category>Product Design</category>
+      <category>Technology</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/creality-raptor-pro-max-review-cover.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/creality-raptor-pro-max-review-cover.jpg" />
+    </item>
+    <item>
       <title>Timekettle Wants to Make AI Translation Smarter by Giving It a Memory</title>
       <link>https://theinspirationgrid.com/editorial/timekettle-wants-to-make-ai-translation-smarter-by-giving-it-a-memory/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/editorial/timekettle-wants-to-make-ai-translation-smarter-by-giving-it-a-memory/</guid>
@@ -346,18 +357,6 @@
       <category>Technology</category>
       <media:content url="https://inspgr.id/app/uploads/2026/08/click-retro-beach-1.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/click-retro-beach-1.jpg" />
-    </item>
-    <item>
-      <title>Epomaker CarbonX Mouse Review: Sharp Performance Without the Premium Price</title>
-      <link>https://theinspirationgrid.com/editorial/epomaker-carbonx-mouse-review-sharp-performance-without-the-premium-price/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/editorial/epomaker-carbonx-mouse-review-sharp-performance-without-the-premium-price/</guid>
-      <description>An incredibly light carbon-fiber gaming mouse with high-end specs that delivers serious performance for the money.</description>
-      <category>Gaming</category>
-      <category>Industrial Design</category>
-      <category>Product Design</category>
-      <category>Technology</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/08/epomaker-carbonx-mouse-review-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/08/epomaker-carbonx-mouse-review-feature.jpg" />
     </item>
   </channel>
 </rss>

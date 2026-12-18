@@ -7,6 +7,16 @@
     <generator>amanshuraikwar.github.io RSS generator</generator>
     <atom:link href="https://amanshuraikwar.github.io/rss/inspiration-grid-illustration.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Worlds Within Worlds: Intricate Illustrations by Antonio Reinhard</title>
+      <link>https://theinspirationgrid.com/worlds-within-worlds-intricate-illustrations-by-antonio-reinhard/</link>
+      <guid isPermaLink="true">https://theinspirationgrid.com/worlds-within-worlds-intricate-illustrations-by-antonio-reinhard/</guid>
+      <description>Indonesia-based illustrator and concept artist Antonio Reinhard Wisesa crafts elaborate imaginary worlds where every surface has a story to tell.</description>
+      <category>Art</category>
+      <category>Illustration</category>
+      <media:content url="https://inspgr.id/app/uploads/2026/12/illustration-antonio-reinhard-feature.jpg" medium="image" />
+      <media:thumbnail url="https://inspgr.id/app/uploads/2026/12/illustration-antonio-reinhard-feature.jpg" />
+    </item>
+    <item>
       <title>Living Geometry: 3D Architectural Explorations by Doze Studio</title>
       <link>https://theinspirationgrid.com/living-geometry-3d-architectural-explorations-by-doze-studio/</link>
       <guid isPermaLink="true">https://theinspirationgrid.com/living-geometry-3d-architectural-explorations-by-doze-studio/</guid>
@@ -320,16 +330,6 @@
       <category>Illustration</category>
       <media:content url="https://inspgr.id/app/uploads/2026/10/illustration-stephan-schmitz-feature.jpg" medium="image" />
       <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/illustration-stephan-schmitz-feature.jpg" />
-    </item>
-    <item>
-      <title>Toylike 3D Characters by Marko Vuckovic</title>
-      <link>https://theinspirationgrid.com/toylike-3d-characters-by-marko-vuckovic/</link>
-      <guid isPermaLink="true">https://theinspirationgrid.com/toylike-3d-characters-by-marko-vuckovic/</guid>
-      <description>New York-based artist and designer Marko Vuckovic has a knack for turning ordinary objects and animals into lovable characters bursting with personality.</description>
-      <category>Art</category>
-      <category>Illustration</category>
-      <media:content url="https://inspgr.id/app/uploads/2026/10/3d-marko-vuckovic-feature.jpg" medium="image" />
-      <media:thumbnail url="https://inspgr.id/app/uploads/2026/10/3d-marko-vuckovic-feature.jpg" />
     </item>
   </channel>
 </rss>
